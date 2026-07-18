@@ -1,4 +1,5 @@
-Hello Git
+Hello Git你好 Git你好 Git你好 Git
 第二次修改
-change on branch
-try
+change on branch分支上的更改
+try尝试尝试
+change on github
